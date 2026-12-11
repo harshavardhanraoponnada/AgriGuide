@@ -1,0 +1,198 @@
+{
+  "evaluated_at": "2026-12-11T08:58:10.505Z",
+  "dataset_size": 24,
+  "exact_match_accuracy": 1,
+  "correct_count": 24,
+  "pii_sanitization_passed": true,
+  "per_outcome": {
+    "Eligible": {
+      "total": 7,
+      "correct": 7
+    },
+    "Not eligible": {
+      "total": 13,
+      "correct": 13
+    },
+    "Needs more information": {
+      "total": 4,
+      "correct": 4
+    }
+  },
+  "latency": {
+    "count": 24,
+    "mean_ms": 0.06,
+    "p50_ms": 0.01,
+    "p95_ms": 0.2,
+    "max_ms": 0.57
+  },
+  "cases": [
+    {
+      "id": "EL-01",
+      "scheme_slug": "pm-kisan",
+      "expected": "Eligible",
+      "predicted": "Eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-02",
+      "scheme_slug": "pm-kisan",
+      "expected": "Not eligible",
+      "predicted": "Not eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-03",
+      "scheme_slug": "pm-kisan",
+      "expected": "Not eligible",
+      "predicted": "Not eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-04",
+      "scheme_slug": "pm-kisan",
+      "expected": "Not eligible",
+      "predicted": "Not eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-05",
+      "scheme_slug": "pm-kisan",
+      "expected": "Not eligible",
+      "predicted": "Not eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-06",
+      "scheme_slug": "pm-kisan",
+      "expected": "Needs more information",
+      "predicted": "Needs more information",
+      "correct": true
+    },
+    {
+      "id": "EL-07",
+      "scheme_slug": "pmfby",
+      "expected": "Eligible",
+      "predicted": "Eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-08",
+      "scheme_slug": "pmfby",
+      "expected": "Eligible",
+      "predicted": "Eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-09",
+      "scheme_slug": "pmfby",
+      "expected": "Not eligible",
+      "predicted": "Not eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-10",
+      "scheme_slug": "pmfby",
+      "expected": "Not eligible",
+      "predicted": "Not eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-11",
+      "scheme_slug": "pmfby",
+      "expected": "Not eligible",
+      "predicted": "Not eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-12",
+      "scheme_slug": "pmfby",
+      "expected": "Needs more information",
+      "predicted": "Needs more information",
+      "correct": true
+    },
+    {
+      "id": "EL-13",
+      "scheme_slug": "aif",
+      "expected": "Eligible",
+      "predicted": "Eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-14",
+      "scheme_slug": "aif",
+      "expected": "Eligible",
+      "predicted": "Eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-15",
+      "scheme_slug": "aif",
+      "expected": "Not eligible",
+      "predicted": "Not eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-16",
+      "scheme_slug": "aif",
+      "expected": "Not eligible",
+      "predicted": "Not eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-17",
+      "scheme_slug": "aif",
+      "expected": "Not eligible",
+      "predicted": "Not eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-18",
+      "scheme_slug": "aif",
+      "expected": "Needs more information",
+      "predicted": "Needs more information",
+      "correct": true
+    },
+    {
+      "id": "EL-19",
+      "scheme_slug": "ap-annadata-sukhibhava",
+      "expected": "Eligible",
+      "predicted": "Eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-20",
+      "scheme_slug": "ap-annadata-sukhibhava",
+      "expected": "Not eligible",
+      "predicted": "Not eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-21",
+      "scheme_slug": "ap-annadata-sukhibhava",
+      "expected": "Not eligible",
+      "predicted": "Not eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-22",
+      "scheme_slug": "ap-annadata-sukhibhava",
+      "expected": "Not eligible",
+      "predicted": "Not eligible",
+      "correct": true
+    },
+    {
+      "id": "EL-23",
+      "scheme_slug": "ap-annadata-sukhibhava",
+      "expected": "Needs more information",
+      "predicted": "Needs more information",
+      "correct": true
+    },
+    {
+      "id": "EL-24",
+      "scheme_slug": "ap-annadata-sukhibhava",
+      "expected": "Eligible",
+      "predicted": "Eligible",
+      "correct": true
+    }
+  ]
+}

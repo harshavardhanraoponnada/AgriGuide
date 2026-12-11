@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-12-11T08:58:31.159Z",
+  "nlp": {
+    "dataset_size": 40,
+    "language_accuracy": 1,
+    "domain_accuracy": 1,
+    "domain_macro_f1": 1,
+    "pipeline_routing_exact_match": 1,
+    "intent_accuracy": 0.975,
+    "entity_micro_f1": 0.9943,
+    "avg_latency_ms": 2.109
+  },
+  "rag": {
+    "dataset_size": 18,
+    "ood_negative_cases": 3,
+    "k": 3,
+    "hit_at_1_rate": 1,
+    "mrr": 1,
+    "recall_at_3": 1,
+    "ndcg_at_3": 1,
+    "precision_at_k": 0.4259,
+    "domain_isolation_rate": 1,
+    "ood_rejection_rate": 1,
+    "latency": {
+      "count": 18,
+      "mean_ms": 791.72,
+      "p50_ms": 535,
+      "p95_ms": 571,
+      "max_ms": 5066
+    }
+  },
+  "eligibility": {
+    "dataset_size": 24,
+    "exact_match_accuracy": 1,
+    "correct_count": 24,
+    "pii_sanitization_passed": true,
+    "latency": {
+      "count": 24,
+      "mean_ms": 0.06,
+      "p50_ms": 0.01,
+      "p95_ms": 0.2,
+      "max_ms": 0.57
+    }
+  },
+  "voice": {
+    "ffmpeg_mp3_transcoding_verified": true,
+    "live_vachana_verified": true,
+    "en_roundtrip_verified": true,
+    "te_roundtrip_verified": true,
+    "tts_mean_latency_ms": 1570,
+    "stt_mean_latency_ms": 444,
+    "status_note": "Live Vachana AI TTS (timbre-v2.5, Nalini, 48kHz linear PCM -> FFmpeg validated MP3) and STT (prisma-v3.0, indic-auto) verified for English and Telugu."
+  }
+}

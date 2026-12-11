@@ -1,0 +1,91 @@
+{
+  "total_samples": 40,
+  "language_accuracy": 1,
+  "domain_accuracy": 1,
+  "domain_macro_f1": 1,
+  "pipeline_routing_exact_match": 1,
+  "intent_accuracy": 0.975,
+  "entity_micro_precision": 0.9886,
+  "entity_micro_recall": 1,
+  "entity_micro_f1": 0.9943,
+  "avg_latency_ms": 2.109,
+  "per_domain_metrics": {
+    "agriculture": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "support": 12
+    },
+    "schemes": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "support": 10
+    },
+    "livestock": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "support": 8
+    },
+    "mixed": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "support": 6
+    },
+    "out_of_domain": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "support": 4
+    }
+  },
+  "confusion_matrix": {
+    "agriculture": {
+      "agriculture": 12,
+      "schemes": 0,
+      "livestock": 0,
+      "mixed": 0,
+      "out_of_domain": 0
+    },
+    "schemes": {
+      "agriculture": 0,
+      "schemes": 10,
+      "livestock": 0,
+      "mixed": 0,
+      "out_of_domain": 0
+    },
+    "livestock": {
+      "agriculture": 0,
+      "schemes": 0,
+      "livestock": 8,
+      "mixed": 0,
+      "out_of_domain": 0
+    },
+    "mixed": {
+      "agriculture": 0,
+      "schemes": 0,
+      "livestock": 0,
+      "mixed": 6,
+      "out_of_domain": 0
+    },
+    "out_of_domain": {
+      "agriculture": 0,
+      "schemes": 0,
+      "livestock": 0,
+      "mixed": 0,
+      "out_of_domain": 4
+    }
+  },
+  "misclassified_samples": [
+    {
+      "id": "sc-07",
+      "query": "పిఎం-కిసాన్ పథకం అర్హత మరియు కావాల్సిన పత్రాలు ఏమిటి?",
+      "expected_domain": "schemes",
+      "predicted_domain": "schemes",
+      "expected_intent": "scheme_eligibility",
+      "predicted_intent": "scheme_information"
+    }
+  ]
+}

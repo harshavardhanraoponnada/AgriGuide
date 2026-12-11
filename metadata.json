@@ -1,0 +1,6 @@
+{
+  "name": "AgriGuide",
+  "description": "AgriGuide: An AI-Powered Agricultural Advisory System — Multilingual, voice-enabled RAG advisory for Agriculture, Government Schemes, and Livestock.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
